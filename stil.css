@@ -214,3 +214,4 @@ footer{border-top:4px solid var(--accent);background:#fff;font-size:.98rem}
   .el .p{transition:none}
 }
 .video-liste{list-style:none}.video-liste a{display:block;padding:12px 0;font-weight:700}
+@media(max-width:900px){html[data-demo] .serit-ust .ic>span:first-child{display:inline;font-size:.8rem}html[data-demo] .serit-ust .ic{justify-content:space-between}}
